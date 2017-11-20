@@ -5,6 +5,7 @@ This page contains materials from [Learning-Markdown (Markdown 入门参考)](ht
 ## Syntax of Markdown
 
 ### 2.1 段落与换行
+```text
 1. 段落的前后必须是空行：
 
 空行指的是行内什么都没有，或者只有空白符（空格或制表符）
@@ -17,4 +18,4 @@ This page contains materials from [Learning-Markdown (Markdown 入门参考)](ht
 然后换行写其它的文字
 
 3. Markdown 中的多数区块都需要在两个空行之间。
-
+```
